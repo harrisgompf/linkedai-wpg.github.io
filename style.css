@@ -314,7 +314,7 @@ body::after { content: none; }
 .intro-grid .sh2 { margin-bottom: 0; }
 .intro-copy p { color: var(--muted); font-size: 1.1rem; line-height: 1.75; margin-bottom: 16px; }
 .intro-copy p:last-child { margin-bottom: 0; }
-.pillars { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--bord); border-radius: var(--r); background: rgba(255,255,255,.015); overflow: hidden; }
+.pillars { display: grid; grid-template-columns: repeat(2, 1fr); border: 1px solid var(--bord); border-radius: var(--r); background: rgba(255,255,255,.015); overflow: hidden; }
 .pillar { padding: 36px 32px 40px; }
 .pillar + .pillar { border-left: 1px solid var(--bord); }
 .pillar-icon { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 10px; color: var(--cyan-bright); background: var(--c08); border: 1px solid rgba(92,198,255,.2); margin-bottom: 22px; }
